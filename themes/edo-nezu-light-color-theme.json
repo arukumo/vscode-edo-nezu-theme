@@ -14,10 +14,11 @@
     // #fffffc: 胡粉色（入力欄 / ドロップダウン背景 / 一部リスト選択）
     //
     // --- 2. 構文・シンタックス主要色（明背景向け伝統色） ---
-    // #1a1306: 憲法黒茶（本文 / 実データ値 / 演算子 / HTML・XML属性値）
+    // #1a1306: 憲法黒茶（本文 / 実データ値 / 演算子）
     // #004898: 瑠璃色（予約語 / 構文骨格 / HTML・XMLタグ名 / サジェスト強調）
     // #03512e: 千歳緑（コメント / 引用 / リンク）
-    // #aa2f2e: 紅樺色（キー / 属性名 / 文字列リテラル）
+    // #aa2f2e: 紅樺色（キー / 属性値 / 文字列リテラル）
+    // #6a5752: 赤味の灰（属性名 / 実体参照。色を抑え、属性値を主役にする） **TODO: 仮配色
     // #006e9d: 青黛（数値 / 定数）
     // #7f2517: 海老茶（Markdown 見出し / 太字 / リスト記号）
     // #ce6718: 飴色（CSSクラス / セレクタ / 検索ハイライト）
@@ -291,9 +292,9 @@
       "settings": { "foreground": "#03512e" }
     },
 
-    // --- 一般文字列リテラル / データキー / 属性名 ---
+    // --- 一般文字列リテラル / データキー ---
     {
-      "name": "Strings, Data Keys, and Attributes",
+      "name": "Strings and Data Keys",
       "scope": [
         "string",
         "string.tag",
@@ -302,12 +303,6 @@
         "meta.preprocessor.string",
         "markup.inline.raw",
         "markup.deleted",
-        "entity.other.attribute-name",
-        "entity.other.attribute-name.html",
-        "entity.other.attribute-name.xml",
-        "entity.other.attribute-name.jsx",
-        "entity.other.attribute-name.tsx",
-        "meta.attribute.html",
         "source.json support.type.property-name.json",
         "meta.structure.dictionary.json support.type.property-name.json",
         "entity.name.tag.yaml",
@@ -318,15 +313,38 @@
       "settings": { "foreground": "#aa2f2e" }
     },
 
-    // --- JSON / YAML / HTML・XML 属性値（本文色に上書き） ---
+    // --- JSON / YAML 値（本文色に上書き） ---
     {
-      "name": "JSON/YAML Values & HTML/XML Attribute Values",
+      "name": "JSON/YAML Values",
       "scope": [
         "source.json string.quoted.double.json",
         "source.yaml string",
         "source.yaml string.unquoted",
         "source.yaml string.quoted.single",
-        "source.yaml string.quoted.double",
+        "source.yaml string.quoted.double"
+      ],
+      "settings": { "foreground": "#1a1306" }
+    },
+
+    // --- HTML・XML 属性名・実体参照（&lt; &amp; &#60; など） ---
+    {
+      "name": "HTML/XML Attribute Names and Entities",
+      "scope": [
+        "entity.other.attribute-name",
+        "entity.other.attribute-name.html",
+        "entity.other.attribute-name.xml",
+        "entity.other.attribute-name.jsx",
+        "entity.other.attribute-name.tsx",
+        "meta.attribute.html",
+        "constant.character.entity"
+      ],
+      "settings": { "foreground": "#6a5752" }
+    },
+
+    // --- HTML・XML 属性値 ---
+    {
+      "name": "HTML/XML Attribute Values",
+      "scope": [
         "string.quoted.double.html",
         "string.quoted.single.html",
         "string.quoted.double.xml",
@@ -336,7 +354,7 @@
         "punctuation.definition.string.begin.xml",
         "punctuation.definition.string.end.xml"
       ],
-      "settings": { "foreground": "#1a1306" }
+      "settings": { "foreground": "#aa2f2e" }
     },
 
     // --- 数値・定数 ---

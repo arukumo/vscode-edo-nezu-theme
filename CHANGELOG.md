@@ -4,6 +4,19 @@ All notable changes to the "edo-nezu-theme" extension will be documented in this
 
 Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how to structure this file.
 
+## [1.0.0] - 2026-12-25
+
+- memo TODO: 記載
+  - change icon picure art
+  - publish 0.1.4 as 1.0.0
+
+## [0.1.4] - 2026-12-22
+
+- memo TODO: 記載
+  - adds keyword
+  - adds html/xml color
+  -
+
 ## [0.1.3] - 2026-09-03
 
 - **Edo Nezu Material Icon Theme**:

@@ -15,7 +15,8 @@
     // #cfcfcc: 白灰（本文 / データ実値 / 演算子）
     // #8fbcbb: 青磁（予約語 / 構文骨格 / HTML・XMLタグ名）
     // #9aaf9a: 柳鼠（コメント / 引用 / リンク）
-    // #d4aca1: 薄柿（キー / 属性名 / プログラミング言語文字列）
+    // #d4aca1: 薄柿（キー / 属性値 / プログラミング言語文字列）
+    // #aa9a94: 赤味の灰（属性名 / 実体参照。色を抑え、属性値を主役にする） **TODO: 仮配色
     // #b5c7a3: 裏柳（数値 / 定数）
     // #9aaf9a: 柳鼠（Markdown 見出し / 太字 / リスト記号）
     // #d6b575: 黄朽葉（CSSクラス / セレクタ / Git変更）
@@ -270,9 +271,9 @@
       "settings": { "foreground": "#9aaf9a" }
     },
 
-    // --- 一般文字列リテラル / データキー / 属性名 ---
+    // --- 一般文字列リテラル / データキー ---
     {
-      "name": "Strings, Data Keys, and Attributes",
+      "name": "Strings and Data Keys",
       "scope": [
         "string",
         "string.tag",
@@ -281,13 +282,6 @@
         "meta.preprocessor.string",
         "markup.inline.raw",
         "markup.deleted",
-        // HTML / XML 属性名
-        "entity.other.attribute-name",
-        "entity.other.attribute-name.html",
-        "entity.other.attribute-name.xml",
-        "entity.other.attribute-name.jsx",
-        "entity.other.attribute-name.tsx",
-        "meta.attribute.html",
         // JSON キー
         "source.json support.type.property-name.json",
         "meta.structure.dictionary.json support.type.property-name.json",
@@ -300,15 +294,38 @@
       "settings": { "foreground": "#d4aca1" }
     },
 
-    // --- JSON / YAML / HTML・XML 属性値（設定値・実データを本文色に上書き） ---
+    // --- JSON / YAML 値（設定値・実データを本文色に上書き） ---
     {
-      "name": "JSON/YAML Values & HTML/XML Attribute Values",
+      "name": "JSON/YAML Values",
       "scope": [
         "source.json string.quoted.double.json",
         "source.yaml string",
         "source.yaml string.unquoted",
         "source.yaml string.quoted.single",
-        "source.yaml string.quoted.double",
+        "source.yaml string.quoted.double"
+      ],
+      "settings": { "foreground": "#cfcfcc" }
+    },
+
+    // --- HTML・XML 属性名・実体参照（&lt; &amp; &#60; など） ---
+    {
+      "name": "HTML/XML Attribute Names and Entities",
+      "scope": [
+        "entity.other.attribute-name",
+        "entity.other.attribute-name.html",
+        "entity.other.attribute-name.xml",
+        "entity.other.attribute-name.jsx",
+        "entity.other.attribute-name.tsx",
+        "meta.attribute.html",
+        "constant.character.entity"
+      ],
+      "settings": { "foreground": "#aa9a94" }
+    },
+
+    // --- HTML・XML 属性値 ---
+    {
+      "name": "HTML/XML Attribute Values",
+      "scope": [
         "string.quoted.double.html",
         "string.quoted.single.html",
         "string.quoted.double.xml",
@@ -318,7 +335,7 @@
         "punctuation.definition.string.begin.xml",
         "punctuation.definition.string.end.xml"
       ],
-      "settings": { "foreground": "#cfcfcc" }
+      "settings": { "foreground": "#d4aca1" }
     },
 
     // --- 数値・定数 ---
