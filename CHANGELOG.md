@@ -23,6 +23,7 @@ First stable release.
 - Adjusted terminal green from `#007b43` to `#316745` in **Edo Nezu Light**.
 - Added Activity Bar item styling (`activityBar.activeBackground`, `modernActivityBarItem.*`) to **Edo Nezu Dark**.
 - Replaced deprecated `modernActivityBar.*` color keys with `modernActivityBarItem.*` in **Edo Nezu Light**.
+- Improved wording and clarity in `README.md`.
 - Updated search keywords in `package.json`.
 
 ## [0.1.3] - 2026-09-03
