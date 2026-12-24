@@ -21,7 +21,7 @@ First stable release.
 - Adjusted keywords, HTML/XML tags, and suggest widget highlights from `#004898` to `#274a78` in **Edo Nezu Light** for a calmer look.
 - Adjusted Git renamed and submodule colors and terminal bright blue from `#004898` to `#006e9d` in **Edo Nezu Light**.
 - Adjusted terminal green from `#007b43` to `#316745` in **Edo Nezu Light**.
-- Added Modern Activity Bar styling (`modernActivityBarItem.*`) to **Edo Nezu Dark**.
+- Added Activity Bar item styling (`activityBar.activeBackground`, `modernActivityBarItem.*`) to **Edo Nezu Dark**.
 - Replaced deprecated `modernActivityBar.*` color keys with `modernActivityBarItem.*` in **Edo Nezu Light**.
 - Updated search keywords in `package.json`.
 

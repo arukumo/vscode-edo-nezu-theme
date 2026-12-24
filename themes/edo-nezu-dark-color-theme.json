@@ -50,6 +50,7 @@
     "tab.inactiveBackground": "#150e04",
     "tab.unfocusedInactiveBackground": "#110c03",
     "activityBar.background": "#150e04",
+    "activityBar.activeBackground": "#5a524c",
     "activityBarBadge.background": "#5b7454",
     "titleBar.activeBackground": "#110c03",
     "statusBar.background": "#1e1607",
