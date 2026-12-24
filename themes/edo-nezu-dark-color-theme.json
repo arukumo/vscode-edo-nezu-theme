@@ -16,7 +16,7 @@
     // #8fbcbb: 青磁（予約語 / 構文骨格 / HTML・XMLタグ名）
     // #9aaf9a: 柳鼠（コメント / 引用 / リンク）
     // #d4aca1: 薄柿（キー / 属性値 / プログラミング言語文字列）
-    // #aa9a94: 赤味の灰（属性名 / 実体参照。色を抑え、属性値を主役にする） **TODO: 仮配色
+    // #a99e93: 茶鼠（HTML・XML 属性名 / 実体参照）
     // #b5c7a3: 裏柳（数値 / 定数）
     // #9aaf9a: 柳鼠（Markdown 見出し / 太字 / リスト記号）
     // #d6b575: 黄朽葉（CSSクラス / セレクタ / Git変更）
@@ -58,6 +58,12 @@
     "statusBarItem.remoteBackground": "#5b7454",
     "progressBar.background": "#5b7454",
     "panel.background": "#150e04",
+
+    // Modern UI ---
+    "modernActivityBarItem.activeForeground": "#f5f2eb",
+    "modernActivityBarItem.hoverForeground": "#f5f2eb",
+    "modernActivityBarItem.activeBackground": "#5a524c",
+    "modernActivityBarItem.hoverBackground": "#5a524c90",
 
     // --- ハイライト & カーソル行 ---
     "editor.selectionBackground": "#f5f2eb38",
@@ -319,7 +325,7 @@
         "meta.attribute.html",
         "constant.character.entity"
       ],
-      "settings": { "foreground": "#aa9a94" }
+      "settings": { "foreground": "#a99e93" }
     },
 
     // --- HTML・XML 属性値 ---

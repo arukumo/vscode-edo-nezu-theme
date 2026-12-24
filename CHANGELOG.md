@@ -6,16 +6,24 @@ Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how 
 
 ## [1.0.0] - 2026-12-25
 
-- memo TODO: 記載
-  - change icon picure art
-  - publish 0.1.4 as 1.0.0
+First stable release.
 
-## [0.1.4] - 2026-12-22
-
-- memo TODO: 記載
-  - adds keyword
-  - adds html/xml color
-  -
+- Redesigned the extension icon.
+- Refined HTML/XML syntax colors so that attribute values stand out from attribute names:
+  - **Edo Nezu Dark**:
+    - Adjusted attribute names from `#d4aca1` to `#a99e93`.
+    - Adjusted attribute values from `#cfcfcc` to `#d4aca1`.
+  - **Edo Nezu Light**:
+    - Adjusted attribute names from `#aa2f2e` to `#6f514c`.
+    - Adjusted attribute values from `#1a1306` to `#aa2f2e`.
+  - **Edo Nezu Dark & Light**:
+    - Added a color for character entities such as `&lt;` and `&amp;` (`constant.character.entity`), matching attribute names.
+- Adjusted keywords, HTML/XML tags, and suggest widget highlights from `#004898` to `#274a78` in **Edo Nezu Light** for a calmer look.
+- Adjusted Git renamed and submodule colors and terminal bright blue from `#004898` to `#006e9d` in **Edo Nezu Light**.
+- Adjusted terminal green from `#007b43` to `#316745` in **Edo Nezu Light**.
+- Added Modern Activity Bar styling (`modernActivityBarItem.*`) to **Edo Nezu Dark**.
+- Replaced deprecated `modernActivityBar.*` color keys with `modernActivityBarItem.*` in **Edo Nezu Light**.
+- Updated search keywords in `package.json`.
 
 ## [0.1.3] - 2026-09-03
 

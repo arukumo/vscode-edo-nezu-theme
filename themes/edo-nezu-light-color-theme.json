@@ -15,10 +15,10 @@
     //
     // --- 2. 構文・シンタックス主要色（明背景向け伝統色） ---
     // #1a1306: 憲法黒茶（本文 / 実データ値 / 演算子）
-    // #004898: 瑠璃色（予約語 / 構文骨格 / HTML・XMLタグ名 / サジェスト強調）
+    // #274a78: 青藍（予約語 / 構文骨格 / HTML・XMLタグ名 / サジェスト強調）
     // #03512e: 千歳緑（コメント / 引用 / リンク）
     // #aa2f2e: 紅樺色（キー / 属性値 / 文字列リテラル）
-    // #6a5752: 赤味の灰（属性名 / 実体参照。色を抑え、属性値を主役にする） **TODO: 仮配色
+    // #6f514c: 煤竹色（HTML・XML 属性名 / 実体参照）
     // #006e9d: 青黛（数値 / 定数）
     // #7f2517: 海老茶（Markdown 見出し / 太字 / リスト記号）
     // #ce6718: 飴色（CSSクラス / セレクタ / 検索ハイライト）
@@ -37,11 +37,10 @@
     // #5b7454: 苔色（Git追加 / ガター追加バー / Git未追跡）
     // #9e6b28: 朽葉色（Git変更 / ガター変更バー）
     // #aa2f2e: 紅樺色（Git削除 / ターミナル赤・明赤）
-    // #007b43: 常磐色（ターミナル緑・明緑）
+    // #316745: 夏虫色（ターミナル緑・明緑）
     // #ebb200: 黄金色（ターミナル黄）
     // #ffdd00: 鬱金色（ターミナル明黄）
-    // #006e9d: 青黛（ターミナル青）
-    // #004898: 瑠璃色（Gitリネーム・サブモジュール / ターミナル明青）
+    // #006e9d: 青黛（Gitリネーム・サブモジュール / ターミナル青・明青）
     // #d7003a: 紅色（構文エラー / Git競合 / ターミナルマゼンタ・明マゼンタ・装飾エラー）
     // #007083: 納戸色（ターミナルシアン・明シアン）
     // #6967ab: 竜胆色（正規表現）
@@ -74,10 +73,10 @@
     "panel.background": "#eeeaec",
 
     // Modern UI ---
-    "modernActivityBar.activeForeground": "#fbf8f5",
-    "modernActivityBar.hoverForeground": "#fbf8f5",
-    "modernActivityBar.activeBackground": "#524e4d80",
-    "modernActivityBar.hoverBackground": "#524e4d40",
+    "modernActivityBarItem.activeForeground": "#fbf8f5",
+    "modernActivityBarItem.hoverForeground": "#fbf8f5",
+    "modernActivityBarItem.activeBackground": "#524e4d80",
+    "modernActivityBarItem.hoverBackground": "#524e4d40",
 
     // --- ハイライト & カーソル行 ---
     "editor.selectionBackground": "#241a0818",
@@ -136,8 +135,8 @@
     "editorSuggestWidget.border": "#dad6d0",
     "editorSuggestWidget.selectedBackground": "#ede9e3",
     "editorSuggestWidget.selectedForeground": "#1a1306",
-    "editorSuggestWidget.highlightForeground": "#004898",
-    "editorSuggestWidget.focusHighlightForeground": "#004898",
+    "editorSuggestWidget.highlightForeground": "#274a78",
+    "editorSuggestWidget.focusHighlightForeground": "#274a78",
 
     "quickInput.background": "#f7f5f2",
     "quickInput.foreground": "#1a1306",
@@ -156,12 +155,12 @@
     "gitDecoration.untrackedResourceForeground": "#5b7454",
     "gitDecoration.addedResourceForeground": "#5b7454",
     "gitDecoration.deletedResourceForeground": "#aa2f2e",
-    "gitDecoration.renamedResourceForeground": "#004898",
+    "gitDecoration.renamedResourceForeground": "#006e9d",
     "gitDecoration.stageModifiedResourceForeground": "#9e6b28",
     "gitDecoration.stageDeletedResourceForeground": "#aa2f2e",
     "gitDecoration.ignoredResourceForeground": "#a8a29e",
     "gitDecoration.conflictingResourceForeground": "#d7003a",
-    "gitDecoration.submoduleResourceForeground": "#004898",
+    "gitDecoration.submoduleResourceForeground": "#006e9d",
     "editorGutter.modifiedBackground": "#9e6b28",
     "editorGutter.addedBackground": "#5b7454",
     "editorGutter.deletedBackground": "#aa2f2e",
@@ -172,7 +171,7 @@
     "terminalCursor.foreground": "#1a1306",
     "terminal.ansiBlack": "#1a1306",
     "terminal.ansiRed": "#aa2f2e",
-    "terminal.ansiGreen": "#007b43",
+    "terminal.ansiGreen": "#316745",
     "terminal.ansiYellow": "#ebb200",
     "terminal.ansiBlue": "#006e9d",
     "terminal.ansiMagenta": "#d7003a",
@@ -180,9 +179,9 @@
     "terminal.ansiWhite": "#fbf8f5",
     "terminal.ansiBrightBlack": "#78716c",
     "terminal.ansiBrightRed": "#aa2f2e",
-    "terminal.ansiBrightGreen": "#007b43",
+    "terminal.ansiBrightGreen": "#316745",
     "terminal.ansiBrightYellow": "#ffdd00",
-    "terminal.ansiBrightBlue": "#004898",
+    "terminal.ansiBrightBlue": "#006e9d",
     "terminal.ansiBrightMagenta": "#d7003a",
     "terminal.ansiBrightCyan": "#007083",
     "terminal.ansiBrightWhite": "#fffffc",
@@ -278,7 +277,7 @@
         "source.coffee.embedded",
         "support.function.git-rebase"
       ],
-      "settings": { "foreground": "#004898" }
+      "settings": { "foreground": "#274a78" }
     },
 
     // --- コメント・引用 ---
@@ -338,7 +337,7 @@
         "meta.attribute.html",
         "constant.character.entity"
       ],
-      "settings": { "foreground": "#6a5752" }
+      "settings": { "foreground": "#6f514c" }
     },
 
     // --- HTML・XML 属性値 ---
