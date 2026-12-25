@@ -20,7 +20,8 @@ First stable release.
   | Light | HTML/XML attribute names, so that attribute values stand out | `#aa2f2e` | `#6f514c` |
   | Light | HTML/XML attribute values | `#1a1306` | `#aa2f2e` |
   | Light | Keywords, HTML/XML tags, and suggest widget highlights, for a calmer look | `#004898` | `#274a78` |
-  | Light | Git renamed and submodule colors, terminal bright blue | `#004898` | `#006e9d` |
+  | Light | Git renamed and submodule colors | `#004898` | `#006e9d` |
+  | Light | Terminal bright blue, for a calmer look | `#004898` | `#274a78` |
   | Light | Terminal green | `#007b43` | `#316745` |
 
 - Consolidated similar colors into existing ones to reduce the palette. The visual difference is subtle, and alpha values are unchanged.

@@ -73,7 +73,7 @@
     // #ebb200: 黄金色【黄】
     // #ffdd00: 鬱金色【明黄】
     // #006e9d: 青黛【青】
-    // #006e9d: 青黛【明青】
+    // #274a78: 青藍【明青】
     // #d7003a: 紅色【マゼンタ】
     // #d7003a: 紅色【明マゼンタ】
     // #007083: 納戸色【シアン】
@@ -228,7 +228,7 @@
     "terminal.ansiBrightRed": "#aa2f2e",
     "terminal.ansiBrightGreen": "#316745",
     "terminal.ansiBrightYellow": "#ffdd00",
-    "terminal.ansiBrightBlue": "#006e9d",
+    "terminal.ansiBrightBlue": "#274a78",
     "terminal.ansiBrightMagenta": "#d7003a",
     "terminal.ansiBrightCyan": "#007083",
     "terminal.ansiBrightWhite": "#fffffc",
