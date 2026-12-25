@@ -17,7 +17,7 @@
     // #1e1607: 憲法染【背景・入力欄】（入力欄 / ドロップダウン）
     // #2a1f0a: 黒褐【背景・リスト選択】（リストの選択行）
     // #2a1f0a: 黒褐【背景・メニュー選択】（メニュー選択 / サジェスト選択 / クイック入力選択 / セカンダリボタン）
-    // #221908: 黒檀【背景・リストホバー】（リストのホバー / 非アクティブ選択）
+    // #2a1f0a: 黒褐【背景・リスト非アクティブ選択】（フォーカスのないリストの選択行）
     //
     // --- 2. 構文・シンタックス主要色 ---
     // #cfcfcc: 白灰【構文・本文】（本文 / データ実値 / 演算子 / ターミナル文字）
@@ -83,10 +83,11 @@
     //
     // --- 6. アルファ値・透過 ---
     // #f2eee8: 生成り【透過・選択範囲】（選択範囲 / 同じ文字列のハイライト / 非アクティブ選択）
-    // #1e1607: 憲法染【透過・現在行】（カーソル行のハイライト）
+    // #2a1f0a: 黒褐【透過・現在行】（カーソル行のハイライト）
     // #f2eee8: 生成り【透過・単語ハイライト】（カーソル位置の単語のハイライト）
     // #c7a252: 黄土色【透過・検索一致】（検索一致のハイライト）
     // #f2eee8: 生成り【透過・スクロールバー】（スクロールバー）
+    // #221908: 黒檀【透過・リストホバー】（リストのホバー）
     // #221908: 黒檀【透過・インデントガイド】（インデントガイド）
     // #524e4d: 消炭色【透過・アクティブインデントガイド】（カーソル位置のインデントガイド）
     // #524e4d: 消炭色【透過・アクティビティバー選択】（アクティビティバーの選択中・ホバーの背景）
@@ -128,7 +129,7 @@
     "editor.selectionBackground": "#f2eee838",
     "editor.selectionHighlightBackground": "#f2eee820",
     "editor.inactiveSelectionBackground": "#f2eee818",
-    "editor.lineHighlightBackground": "#1e160780",
+    "editor.lineHighlightBackground": "#2a1f0a80",
     "editor.lineHighlightBorder": "#00000000",
     "editor.wordHighlightBackground": "#f2eee81c",
     "editor.wordHighlightStrongBackground": "#f2eee828",
@@ -193,7 +194,7 @@
     "list.hoverBackground": "#22190880",
     "list.activeSelectionBackground": "#2a1f0a",
     "list.activeSelectionForeground": "#fffffc",
-    "list.inactiveSelectionBackground": "#221908",
+    "list.inactiveSelectionBackground": "#2a1f0a",
 
     // --- Git ステータス & ガター差分 ---
     "gitDecoration.modifiedResourceForeground": "#d6b575",

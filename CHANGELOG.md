@@ -15,6 +15,8 @@ First stable release.
   | --- | --- | --- | --- |
   | Dark | HTML/XML attribute names, so that attribute values stand out | `#d4aca1` | `#a99e93` |
   | Dark | HTML/XML attribute values | `#cfcfcc` | `#d4aca1` |
+  | Dark | Selected item in an unfocused list, such as the Explorer, for better visibility (`list.inactiveSelectionBackground`) | `#221908` | `#2a1f0a` |
+  | Dark | Current line highlight, for better visibility (`editor.lineHighlightBackground`) | `#1e160780` | `#2a1f0a80` |
   | Light | HTML/XML attribute names, so that attribute values stand out | `#aa2f2e` | `#6f514c` |
   | Light | HTML/XML attribute values | `#1a1306` | `#aa2f2e` |
   | Light | Keywords, HTML/XML tags, and suggest widget highlights, for a calmer look | `#004898` | `#274a78` |

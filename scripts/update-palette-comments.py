@@ -29,7 +29,7 @@ SECTIONS=[
  ('背景・入力欄','入力欄 / ドロップダウン','input.background'),
  ('背景・リスト選択','リストの選択行','list.activeSelectionBackground'),
  ('背景・メニュー選択','メニュー選択 / サジェスト選択 / クイック入力選択 / セカンダリボタン','menu.selectionBackground'),
- ('背景・リストホバー','リストのホバー / 非アクティブ選択','list.inactiveSelectionBackground'),
+ ('背景・リスト非アクティブ選択','フォーカスのないリストの選択行','list.inactiveSelectionBackground'),
 ]),
 ('2. 構文・シンタックス主要色',[
  ('構文・本文','本文 / データ実値 / 演算子 / ターミナル文字','editor.foreground'),
@@ -82,6 +82,7 @@ SECTIONS=[
  ('透過・単語ハイライト','カーソル位置の単語のハイライト','editor.wordHighlightBackground'),
  ('透過・検索一致','検索一致のハイライト','editor.findMatchBackground'),
  ('透過・スクロールバー','スクロールバー','scrollbarSlider.background'),
+ ('透過・リストホバー','リストのホバー','list.hoverBackground'),
  ('透過・インデントガイド','インデントガイド','editorIndentGuide.background1'),
  ('透過・アクティブインデントガイド','カーソル位置のインデントガイド','editorIndentGuide.activeBackground1'),
  ('透過・アクティビティバー選択','アクティビティバーの選択中・ホバーの背景','modernActivityBarItem.hoverBackground'),
