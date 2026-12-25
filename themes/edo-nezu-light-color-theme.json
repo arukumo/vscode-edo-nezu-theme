@@ -4,49 +4,96 @@
     // =========================================================================
     // 江戸鼠ライトテーマ 使用色パレット（Edo Nezu Light Palette）
     // =========================================================================
-    // --- 1. 背景階層（鳥の子色・白練ベース） ---
-    // #fbf8f5: 鳥の子色（基準エディタ背景 / アクティブタブ）
-    // #f7f5f2: 白練（サイドバー / タイトルバー / ステータスバー / エディタグループヘッダ）
-    // #ede9e3: 薄鈍/利休白茶（非アクティブタブ / メニュー選択 / サジェスト選択）
-    // #f2eee8: 生成り（非アクティブ非フォーカスタブ）
-    // #eeeaec: 灰桜（パネル背景）
-    // #524e4d: 消炭色（アクティビティバー背景）
-    // #fffffc: 胡粉色（入力欄 / ドロップダウン背景 / 一部リスト選択）
+    // --- 1. 背景階層 ---
+    // #fbf8f5: 鳥の子色【背景・基準】（エディタ / フォーカスのないアクティブタブ）
+    // #fbf8f5: 鳥の子色【背景・アクティブタブ】（アクティブタブ）
+    // #f7f5f2: 白練【背景・サイドバー】（サイドバー / ステータスバー / メニュー / ホバー / サジェスト / クイック入力）
+    // #f7f5f2: 白練【背景・タイトルバー】（タイトルバー）
+    // #524e4d: 消炭色【背景・アクティビティバー】（アクティビティバー）
+    // #eeeaec: 白梅鼠【背景・パネル】（パネル）
+    // #f7f5f2: 白練【背景・タブバー】（タブの並ぶ帯 / タブなしヘッダ）
+    // #ede9e3: 素色【背景・非アクティブタブ】（非アクティブタブ）
+    // #f2eee8: 生成り【背景・非フォーカス非アクティブタブ】（フォーカスのないグループの非アクティブタブ）
+    // #fffffc: 胡粉色【背景・入力欄】（入力欄 / ドロップダウン）
+    // #f7f5f2: 白練【背景・リスト選択】（リストの選択行）
+    // #ede9e3: 素色【背景・メニュー選択】（メニュー選択 / サジェスト選択 / クイック入力選択 / セカンダリボタン）
+    // #fffffc: 胡粉色【背景・リスト非アクティブ選択】（フォーカスのないリストの選択行）
     //
-    // --- 2. 構文・シンタックス主要色（明背景向け伝統色） ---
-    // #1a1306: 憲法黒茶（本文 / 実データ値 / 演算子 / HTML・XML属性値）
-    // #004898: 瑠璃色（予約語 / 構文骨格 / HTML・XMLタグ名 / サジェスト強調）
-    // #03512e: 千歳緑（コメント / 引用 / リンク）
-    // #aa2f2e: 紅樺色（キー / 属性名 / 文字列リテラル）
-    // #006e9d: 青黛（数値 / 定数）
-    // #7f2517: 海老茶（Markdown 見出し / 太字 / リスト記号）
-    // #ce6718: 飴色（CSSクラス / セレクタ / 検索ハイライト）
+    // --- 2. 構文・シンタックス主要色 ---
+    // #1a1306: 憲法黒茶【構文・本文】（本文 / データ実値 / 演算子 / ターミナル文字）
+    // #274a78: 青藍【構文・予約語】（予約語 / 構文骨格 / HTML・XML タグ名 / サジェスト強調）
+    // #03512e: 深緑【構文・コメント】（コメント / 引用）
+    // #aa2f2e: 紅樺色【構文・文字列】（文字列 / キー / 属性値）
+    // #6f514c: 煤竹色【構文・属性名】（HTML・XML 属性名 / 実体参照）
+    // #006e9d: 青黛【構文・数値】（数値 / 定数）
+    // #7f2517: 海老茶【構文・見出し】（Markdown 見出し / 太字 / リスト記号）
+    // #ce6718: 飴色【構文・CSS クラス】（CSS クラス / セレクタ）
+    // #6967ab: 竜胆色【構文・正規表現】（正規表現）
+    // #d7003a: 紅色【構文・エラー】（構文エラー）
+    // #8c877d: 薄銀鼠【構文・タグ記号】（タグ記号「< > /」）
     //
-    // --- 3. UIテキスト・境界・補助色 ---
-    // #1a1306: 憲法黒茶（主テキスト / アクティブタブ文字 / 入力文字）
-    // #524e4d: 消炭色（UI前景色 / ステータスバー文字 / サッシュホバー境界）
-    // #78716c: 灰茶/薄墨色（非アクティブ文字 / プレースホルダー / ピッカー見出し）
-    // #a8a29e: 素鼠（行番号 / ガイド線 / Git無視 / 入力プレースホルダー）
-    // #dad6d0: 利休鼠/薄灰（境界線 / 枠線 / セパレータ / 各種ボーダー）
-    // #8c877d: 薄銀鼠（タグ記号 < > /）
-    // #4d5141: 鶯茶（Markdown引用ボーダー）
+    // --- 3. UI テキスト・境界 ---
+    // #524e4d: 消炭色【文字・UI 標準】（UI 前景色 / ステータスバー文字）
+    // #1a1306: 憲法黒茶【文字・メニュー】（メニュー / ホバー / サジェスト / クイック入力の文字）
+    // #1a1306: 憲法黒茶【文字・アクティブ】（アクティブタブ文字 / 入力文字）
+    // #1a1306: 憲法黒茶【文字・選択中】（リスト・メニュー・サジェストの選択中の文字）
+    // #fbf8f5: 鳥の子色【文字・ボタン】（ボタン文字）
+    // #fbf8f5: 鳥の子色【文字・アクティビティバー】（アクティビティバーの選択中・ホバーのアイコン）
+    // #78716c: 鈍色【文字・非アクティブ】（非アクティブタブ文字 / ピッカー見出し）
+    // #a8a29e: 素鼠【文字・プレースホルダー】（入力欄のプレースホルダー）
+    // #a8a29e: 素鼠【文字・行番号】（行番号）
+    // #1a1306: 憲法黒茶【文字・現在行番号】（カーソル行の行番号）
+    // #dad6d0: 絹鼠【境界・標準】（境界線 / 枠線 / セパレータ）
+    // #e2ded9: 白鼠【境界・区切り線】（メニュー区切り線 / セカンダリボタンのホバー）
+    // #524e4d: 消炭色【境界・サッシュ】（サッシュのホバー）
     //
-    // --- 4. 状態・アクセント（Git / システム / ターミナル） ---
-    // #5d7d6b: 柳鼠（ボタン背景 / バッジ / リモート / プログレスバー / フォーカス枠 / リンクホバー / ターミナル装飾成功）
-    // #5b7454: 苔色（Git追加 / ガター追加バー / Git未追跡）
-    // #9e6b28: 朽葉色（Git変更 / ガター変更バー）
-    // #aa2f2e: 紅樺色（Git削除 / ターミナル赤・明赤）
-    // #007b43: 常磐色（ターミナル緑・明緑）
-    // #ebb200: 黄金色（ターミナル黄）
-    // #ffdd00: 鬱金色（ターミナル明黄）
-    // #006e9d: 青黛（ターミナル青）
-    // #004898: 瑠璃色（Gitリネーム・サブモジュール / ターミナル明青）
-    // #d7003a: 紅色（構文エラー / Git競合 / ターミナルマゼンタ・明マゼンタ・装飾エラー）
-    // #007083: 納戸色（ターミナルシアン・明シアン）
-    // #6967ab: 竜胆色（正規表現）
-    // #dbced1: 灰桜（デバッグ中ステータスバー）
+    // --- 4. 状態・アクセント（Git / システム） ---
+    // #5d7d6b: 青鈍【アクセント】（ボタン / バッジ / フォーカス枠 / プログレスバー / リモート）
+    // #03512e: 深緑【リンク】（リンク）
+    // #5d7d6b: 青鈍【リンク・ホバー】（リンクのホバー）
+    // #8c877d: 薄銀鼠【引用ボーダー】（Markdown 引用の縦線）
+    // #5b7454: 苔色【Git・追加】（Git 追加 / 未追跡 / ガター追加）
+    // #9e6b28: 朽葉色【Git・変更】（Git 変更 / ガター変更）
+    // #aa2f2e: 紅樺色【Git・削除】（Git 削除 / ガター削除）
+    // #006e9d: 青黛【Git・リネーム】（Git リネーム / サブモジュール）
+    // #d7003a: 紅色【Git・競合】（Git 競合）
+    // #a8a29e: 素鼠【Git・無視】（Git 無視）
+    // #dbced1: 灰桜【デバッグ】（デバッグ中のステータスバー）
+    // #5d7d6b: 青鈍【実行マーク・成功】（ターミナルのコマンド成功マーク）
+    // #d7003a: 紅色【実行マーク・失敗】（ターミナルのコマンド失敗マーク）
+    // #78716c: 鈍色【実行マーク・既定】（ターミナルのコマンド実行マーク）
     //
-    // --- 5. アルファ値・透過 -----
+    // --- 5. ターミナル（ANSI カラー） ---
+    // #1a1306: 憲法黒茶【黒】
+    // #78716c: 鈍色【明黒】
+    // #aa2f2e: 紅樺色【赤】
+    // #aa2f2e: 紅樺色【明赤】
+    // #316745: 千歳緑【緑】
+    // #316745: 千歳緑【明緑】
+    // #ebb200: 黄金色【黄】
+    // #ffdd00: 鬱金色【明黄】
+    // #006e9d: 青黛【青】
+    // #274a78: 青藍【明青】
+    // #d7003a: 紅色【マゼンタ】
+    // #d7003a: 紅色【明マゼンタ】
+    // #007083: 納戸色【シアン】
+    // #007083: 納戸色【明シアン】
+    // #fbf8f5: 鳥の子色【白】
+    // #fffffc: 胡粉色【明白】
+    //
+    // --- 6. アルファ値・透過 ---
+    // #1a1306: 憲法黒茶【透過・選択範囲】（選択範囲 / 同じ文字列のハイライト / 非アクティブ選択）
+    // #1a1306: 憲法黒茶【透過・現在行】（カーソル行のハイライト）
+    // #006e9d: 青黛【透過・単語ハイライト】（カーソル位置の単語のハイライト）
+    // #ce6718: 飴色【透過・検索一致】（検索一致のハイライト）
+    // #524e4d: 消炭色【透過・スクロールバー】（スクロールバー）
+    // #fffffc: 胡粉色【透過・リストホバー】（リストのホバー）
+    // #524e4d: 消炭色【透過・インデントガイド】（インデントガイド）
+    // #524e4d: 消炭色【透過・アクティブインデントガイド】（カーソル位置のインデントガイド）
+    // #524e4d: 消炭色【透過・アクティビティバー選択】（アクティビティバーの選択中・ホバーの背景）
+    // #524e4d: 消炭色【透過・ターミナル選択】（ターミナルの選択範囲）
+    // #ede9e3: 素色【透過・引用背景】（Markdown 引用の背景）
+    //
     // #00000000: 完全透明（ボーダー非表示など）
     // =========================================================================
     // --- 文字色 ---
@@ -73,16 +120,16 @@
     "panel.background": "#eeeaec",
 
     // Modern UI ---
-    "modernActivityBar.activeForeground": "#fbf8f5",
-    "modernActivityBar.hoverForeground": "#fbf8f5",
-    "modernActivityBar.activeBackground": "#524e4d80",
-    "modernActivityBar.hoverBackground": "#524e4d40",
+    "modernActivityBarItem.activeForeground": "#fbf8f5",
+    "modernActivityBarItem.hoverForeground": "#fbf8f5",
+    "modernActivityBarItem.activeBackground": "#524e4d80",
+    "modernActivityBarItem.hoverBackground": "#524e4d40",
 
     // --- ハイライト & カーソル行 ---
-    "editor.selectionBackground": "#241a0818",
-    "editor.selectionHighlightBackground": "#241a080d",
-    "editor.inactiveSelectionBackground": "#241a080a",
-    "editor.lineHighlightBackground": "#241a0808",
+    "editor.selectionBackground": "#1a130618",
+    "editor.selectionHighlightBackground": "#1a13060d",
+    "editor.inactiveSelectionBackground": "#1a13060a",
+    "editor.lineHighlightBackground": "#1a130608",
     "editor.lineHighlightBorder": "#00000000",
     "editor.wordHighlightBackground": "#006e9d18",
     "editor.wordHighlightStrongBackground": "#006e9d28",
@@ -135,8 +182,8 @@
     "editorSuggestWidget.border": "#dad6d0",
     "editorSuggestWidget.selectedBackground": "#ede9e3",
     "editorSuggestWidget.selectedForeground": "#1a1306",
-    "editorSuggestWidget.highlightForeground": "#004898",
-    "editorSuggestWidget.focusHighlightForeground": "#004898",
+    "editorSuggestWidget.highlightForeground": "#274a78",
+    "editorSuggestWidget.focusHighlightForeground": "#274a78",
 
     "quickInput.background": "#f7f5f2",
     "quickInput.foreground": "#1a1306",
@@ -155,12 +202,12 @@
     "gitDecoration.untrackedResourceForeground": "#5b7454",
     "gitDecoration.addedResourceForeground": "#5b7454",
     "gitDecoration.deletedResourceForeground": "#aa2f2e",
-    "gitDecoration.renamedResourceForeground": "#004898",
+    "gitDecoration.renamedResourceForeground": "#006e9d",
     "gitDecoration.stageModifiedResourceForeground": "#9e6b28",
     "gitDecoration.stageDeletedResourceForeground": "#aa2f2e",
     "gitDecoration.ignoredResourceForeground": "#a8a29e",
     "gitDecoration.conflictingResourceForeground": "#d7003a",
-    "gitDecoration.submoduleResourceForeground": "#004898",
+    "gitDecoration.submoduleResourceForeground": "#006e9d",
     "editorGutter.modifiedBackground": "#9e6b28",
     "editorGutter.addedBackground": "#5b7454",
     "editorGutter.deletedBackground": "#aa2f2e",
@@ -171,7 +218,7 @@
     "terminalCursor.foreground": "#1a1306",
     "terminal.ansiBlack": "#1a1306",
     "terminal.ansiRed": "#aa2f2e",
-    "terminal.ansiGreen": "#007b43",
+    "terminal.ansiGreen": "#316745",
     "terminal.ansiYellow": "#ebb200",
     "terminal.ansiBlue": "#006e9d",
     "terminal.ansiMagenta": "#d7003a",
@@ -179,9 +226,9 @@
     "terminal.ansiWhite": "#fbf8f5",
     "terminal.ansiBrightBlack": "#78716c",
     "terminal.ansiBrightRed": "#aa2f2e",
-    "terminal.ansiBrightGreen": "#007b43",
+    "terminal.ansiBrightGreen": "#316745",
     "terminal.ansiBrightYellow": "#ffdd00",
-    "terminal.ansiBrightBlue": "#004898",
+    "terminal.ansiBrightBlue": "#274a78",
     "terminal.ansiBrightMagenta": "#d7003a",
     "terminal.ansiBrightCyan": "#007083",
     "terminal.ansiBrightWhite": "#fffffc",
@@ -213,7 +260,7 @@
     "textLink.activeForeground": "#5d7d6b",
 
     // --- 引用ブロック ---
-    "textBlockQuote.border": "#4d5141",
+    "textBlockQuote.border": "#8c877d",
     "textBlockQuote.background": "#ede9e360"
   },
   "tokenColors": [
@@ -277,7 +324,7 @@
         "source.coffee.embedded",
         "support.function.git-rebase"
       ],
-      "settings": { "foreground": "#004898" }
+      "settings": { "foreground": "#274a78" }
     },
 
     // --- コメント・引用 ---
@@ -291,9 +338,9 @@
       "settings": { "foreground": "#03512e" }
     },
 
-    // --- 一般文字列リテラル / データキー / 属性名 ---
+    // --- 一般文字列リテラル / データキー ---
     {
-      "name": "Strings, Data Keys, and Attributes",
+      "name": "Strings and Data Keys",
       "scope": [
         "string",
         "string.tag",
@@ -302,12 +349,6 @@
         "meta.preprocessor.string",
         "markup.inline.raw",
         "markup.deleted",
-        "entity.other.attribute-name",
-        "entity.other.attribute-name.html",
-        "entity.other.attribute-name.xml",
-        "entity.other.attribute-name.jsx",
-        "entity.other.attribute-name.tsx",
-        "meta.attribute.html",
         "source.json support.type.property-name.json",
         "meta.structure.dictionary.json support.type.property-name.json",
         "entity.name.tag.yaml",
@@ -318,15 +359,38 @@
       "settings": { "foreground": "#aa2f2e" }
     },
 
-    // --- JSON / YAML / HTML・XML 属性値（本文色に上書き） ---
+    // --- JSON / YAML 値（本文色に上書き） ---
     {
-      "name": "JSON/YAML Values & HTML/XML Attribute Values",
+      "name": "JSON/YAML Values",
       "scope": [
         "source.json string.quoted.double.json",
         "source.yaml string",
         "source.yaml string.unquoted",
         "source.yaml string.quoted.single",
-        "source.yaml string.quoted.double",
+        "source.yaml string.quoted.double"
+      ],
+      "settings": { "foreground": "#1a1306" }
+    },
+
+    // --- HTML・XML 属性名・実体参照（&lt; &amp; &#60; など） ---
+    {
+      "name": "HTML/XML Attribute Names and Entities",
+      "scope": [
+        "entity.other.attribute-name",
+        "entity.other.attribute-name.html",
+        "entity.other.attribute-name.xml",
+        "entity.other.attribute-name.jsx",
+        "entity.other.attribute-name.tsx",
+        "meta.attribute.html",
+        "constant.character.entity"
+      ],
+      "settings": { "foreground": "#6f514c" }
+    },
+
+    // --- HTML・XML 属性値 ---
+    {
+      "name": "HTML/XML Attribute Values",
+      "scope": [
         "string.quoted.double.html",
         "string.quoted.single.html",
         "string.quoted.double.xml",
@@ -336,7 +400,7 @@
         "punctuation.definition.string.begin.xml",
         "punctuation.definition.string.end.xml"
       ],
-      "settings": { "foreground": "#1a1306" }
+      "settings": { "foreground": "#aa2f2e" }
     },
 
     // --- 数値・定数 ---

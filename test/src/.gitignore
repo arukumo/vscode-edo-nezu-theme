@@ -1,0 +1,4 @@
+# Git 無視の色（gitDecoration.ignoredResourceForeground）の確認用
+# ignored/ と *.log は Git に入らないので、確認したいときは scripts/make-temporary-testfiles.sh で作る
+ignored/
+*.log

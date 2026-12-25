@@ -1,0 +1,4 @@
+{
+  // test/src を開いたときに、親フォルダの Git リポジトリを確認なしで読み込む
+  "git.openRepositoryInParentFolders": "always"
+}
