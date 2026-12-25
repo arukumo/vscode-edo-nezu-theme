@@ -4,37 +4,95 @@
     // =========================================================================
     // 江戸鼠ダークテーマ 使用色パレット（Edo Nezu Palette）
     // =========================================================================
-    // --- 1. 背景階層（憲法黒茶ベース） ---
-    // #1a1306: 憲法黒茶（基準エディタ背景）
-    // #1e1607: 涅色/憲法染（サイドバー / タブ / 入力欄）
-    // #150e04: 暗黒色/濡羽黒（アクティビティバー / タブ隙間 / パネル）
-    // #110c03: 漆黒（タイトルバー）
-    // #2a1f0a: 黒褐（選択ハイライト背景 / ホバー）
+    // --- 1. 背景階層 ---
+    // #1a1306: 憲法黒茶【背景・基準】（エディタ / フォーカスのないアクティブタブ）
+    // #1e1607: 憲法染【背景・アクティブタブ】（アクティブタブ）
+    // #1e1607: 憲法染【背景・サイドバー】（サイドバー / ステータスバー / メニュー / ホバー / サジェスト / クイック入力）
+    // #110c03: 漆黒【背景・タイトルバー】（タイトルバー）
+    // #150e04: 暗黒色【背景・アクティビティバー】（アクティビティバー）
+    // #150e04: 暗黒色【背景・パネル】（パネル）
+    // #150e04: 暗黒色【背景・タブバー】（タブの並ぶ帯 / タブなしヘッダ）
+    // #150e04: 暗黒色【背景・非アクティブタブ】（非アクティブタブ）
+    // #110c03: 漆黒【背景・非フォーカス非アクティブタブ】（フォーカスのないグループの非アクティブタブ）
+    // #1e1607: 憲法染【背景・入力欄】（入力欄 / ドロップダウン）
+    // #2a1f0a: 黒褐【背景・リスト選択】（リストの選択行）
+    // #2a1f0a: 黒褐【背景・メニュー選択】（メニュー選択 / サジェスト選択 / クイック入力選択 / セカンダリボタン）
+    // #221908: 黒檀【背景・リストホバー】（リストのホバー / 非アクティブ選択）
     //
     // --- 2. 構文・シンタックス主要色 ---
-    // #cfcfcc: 白灰（本文 / データ実値 / 演算子）
-    // #8fbcbb: 青磁（予約語 / 構文骨格 / HTML・XMLタグ名）
-    // #9aaf9a: 柳鼠（コメント / 引用 / リンク）
-    // #d4aca1: 薄柿（キー / 属性値 / プログラミング言語文字列）
-    // #a99e93: 茶鼠（HTML・XML 属性名 / 実体参照）
-    // #b5c7a3: 裏柳（数値 / 定数）
-    // #9aaf9a: 柳鼠（Markdown 見出し / 太字 / リスト記号）
-    // #d6b575: 黄朽葉（CSSクラス / セレクタ / Git変更）
+    // #cfcfcc: 白灰【構文・本文】（本文 / データ実値 / 演算子 / ターミナル文字）
+    // #8fbcbb: 青磁【構文・予約語】（予約語 / 構文骨格 / HTML・XML タグ名 / サジェスト強調）
+    // #9aaf9a: 柳鼠【構文・コメント】（コメント / 引用）
+    // #d4aca1: 薄柿【構文・文字列】（文字列 / キー / 属性値）
+    // #a99e93: 茶鼠【構文・属性名】（HTML・XML 属性名 / 実体参照）
+    // #b5c7a3: 裏柳【構文・数値】（数値 / 定数）
+    // #9aaf9a: 柳鼠【構文・見出し】（Markdown 見出し / 太字 / リスト記号）
+    // #d6b575: 黄朽葉【構文・CSS クラス】（CSS クラス / セレクタ）
+    // #d38e8e: 退紅【構文・正規表現】（正規表現）
+    // #df8a96: 甚三紅【構文・エラー】（構文エラー）
+    // #8c877d: 薄銀鼠【構文・タグ記号】（タグ記号「< > /」）
     //
-    // --- 3. UIテキスト・境界・補助色 ---
-    // #fffffc: 胡粉色（最前面文字 / 選択文字 / ボタン文字）
-    // #f5f2eb: 生成色/鳥の子色（アクティブタブ文字 / 選択ハイライト）
-    // #8c877d: 薄銀鼠/素鼠（非アクティブ文字 / プレースホルダー / タグ記号）
-    // #5a524c: 消炭色/丼鼠（行番号 / ガイド線）
-    // #39342c: 黒鳶/暗黒茶（境界線 / 枠線 / セパレータ）
+    // --- 3. UI テキスト・境界 ---
+    // #cfcfcc: 白灰【文字・UI 標準】（UI 前景色 / ステータスバー文字）
+    // #cfcfcc: 白灰【文字・メニュー】（メニュー / ホバー / サジェスト / クイック入力の文字）
+    // #f2eee8: 生成り【文字・アクティブ】（アクティブタブ文字 / 入力文字）
+    // #fffffc: 胡粉色【文字・選択中】（リスト・メニュー・サジェストの選択中の文字）
+    // #fffffc: 胡粉色【文字・ボタン】（ボタン文字）
+    // #f2eee8: 生成り【文字・アクティビティバー】（アクティビティバーの選択中・ホバーのアイコン）
+    // #8c877d: 薄銀鼠【文字・非アクティブ】（非アクティブタブ文字 / ピッカー見出し）
+    // #8c877d: 薄銀鼠【文字・プレースホルダー】（入力欄のプレースホルダー）
+    // #524e4d: 消炭色【文字・行番号】（行番号）
+    // #cfcfcc: 白灰【文字・現在行番号】（カーソル行の行番号）
+    // #39342c: 黒鳶【境界・標準】（境界線 / 枠線 / セパレータ）
+    // #39342c: 黒鳶【境界・区切り線】（メニュー区切り線 / セカンダリボタンのホバー）
+    // #dad6d0: 絹鼠【境界・サッシュ】（サッシュのホバー）
     //
     // --- 4. 状態・アクセント（Git / システム） ---
-    // #5b7454: 苔色（ボタン / バッジ / リモート / 引用ボーダー）
-    // #947a6d: 胡桃色（デバッグ中ステータスバー）
-    // #d38e8e: 薄紅梅/撫子色（Git削除 / 正規表現）
-    // #df8a96: 甚三紅（エラー / Git競合）
+    // #5b7454: 苔色【アクセント】（ボタン / バッジ / フォーカス枠 / プログレスバー / リモート）
+    // #9aaf9a: 柳鼠【リンク】（リンク）
+    // #b5c7a3: 裏柳【リンク・ホバー】（リンクのホバー）
+    // #5b7454: 苔色【引用ボーダー】（Markdown 引用の縦線）
+    // #9aaf9a: 柳鼠【Git・追加】（Git 追加 / 未追跡 / ガター追加）
+    // #d6b575: 黄朽葉【Git・変更】（Git 変更 / ガター変更）
+    // #d38e8e: 退紅【Git・削除】（Git 削除 / ガター削除）
+    // #8fbcbb: 青磁【Git・リネーム】（Git リネーム / サブモジュール）
+    // #df8a96: 甚三紅【Git・競合】（Git 競合）
+    // #78716c: 鈍色【Git・無視】（Git 無視）
+    // #947a6d: 胡桃色【デバッグ】（デバッグ中のステータスバー）
+    // #9aaf9a: 柳鼠【実行マーク・成功】（ターミナルのコマンド成功マーク）
+    // #df8a96: 甚三紅【実行マーク・失敗】（ターミナルのコマンド失敗マーク）
+    // #8c877d: 薄銀鼠【実行マーク・既定】（ターミナルのコマンド実行マーク）
     //
-    // --- 5. アルファ値・透過 -----
+    // --- 5. ターミナル（ANSI カラー） ---
+    // #1e1607: 憲法染【黒】
+    // #78716c: 鈍色【明黒】
+    // #d38e8e: 退紅【赤】
+    // #df9f9f: 紅梅色【明赤】
+    // #9aaf9a: 柳鼠【緑】
+    // #b5c7a3: 裏柳【明緑】
+    // #d6b575: 黄朽葉【黄】
+    // #e2c98f: 枯色【明黄】
+    // #8fbcbb: 青磁【青】
+    // #8fbcbb: 青磁【明青】
+    // #d4aca1: 薄柿【マゼンタ】
+    // #dfbec4: 薄色【明マゼンタ】
+    // #8fbcbb: 青磁【シアン】
+    // #8fbcbb: 青磁【明シアン】
+    // #cfcfcc: 白灰【白】
+    // #f2eee8: 生成り【明白】
+    //
+    // --- 6. アルファ値・透過 ---
+    // #f2eee8: 生成り【透過・選択範囲】（選択範囲 / 同じ文字列のハイライト / 非アクティブ選択）
+    // #1e1607: 憲法染【透過・現在行】（カーソル行のハイライト）
+    // #f2eee8: 生成り【透過・単語ハイライト】（カーソル位置の単語のハイライト）
+    // #c7a252: 黄土色【透過・検索一致】（検索一致のハイライト）
+    // #f2eee8: 生成り【透過・スクロールバー】（スクロールバー）
+    // #221908: 黒檀【透過・インデントガイド】（インデントガイド）
+    // #524e4d: 消炭色【透過・アクティブインデントガイド】（カーソル位置のインデントガイド）
+    // #524e4d: 消炭色【透過・アクティビティバー選択】（アクティビティバーの選択中・ホバーの背景）
+    // #524e4d: 消炭色【透過・ターミナル選択】（ターミナルの選択範囲）
+    // #1e1607: 憲法染【透過・引用背景】（Markdown 引用の背景）
+    //
     // #00000000: 完全透明（ボーダー非表示など）
     // =========================================================================
     // --- 文字色 ---
@@ -50,7 +108,7 @@
     "tab.inactiveBackground": "#150e04",
     "tab.unfocusedInactiveBackground": "#110c03",
     "activityBar.background": "#150e04",
-    "activityBar.activeBackground": "#5a524c",
+    "activityBar.activeBackground": "#524e4d",
     "activityBarBadge.background": "#5b7454",
     "titleBar.activeBackground": "#110c03",
     "statusBar.background": "#1e1607",
@@ -61,36 +119,36 @@
     "panel.background": "#150e04",
 
     // Modern UI ---
-    "modernActivityBarItem.activeForeground": "#f5f2eb",
-    "modernActivityBarItem.hoverForeground": "#f5f2eb",
-    "modernActivityBarItem.activeBackground": "#5a524c",
-    "modernActivityBarItem.hoverBackground": "#5a524c90",
+    "modernActivityBarItem.activeForeground": "#f2eee8",
+    "modernActivityBarItem.hoverForeground": "#f2eee8",
+    "modernActivityBarItem.activeBackground": "#524e4d",
+    "modernActivityBarItem.hoverBackground": "#524e4d90",
 
     // --- ハイライト & カーソル行 ---
-    "editor.selectionBackground": "#f5f2eb38",
-    "editor.selectionHighlightBackground": "#f5f2eb20",
-    "editor.inactiveSelectionBackground": "#f5f2eb18",
+    "editor.selectionBackground": "#f2eee838",
+    "editor.selectionHighlightBackground": "#f2eee820",
+    "editor.inactiveSelectionBackground": "#f2eee818",
     "editor.lineHighlightBackground": "#1e160780",
     "editor.lineHighlightBorder": "#00000000",
-    "editor.wordHighlightBackground": "#f5f2eb1c",
-    "editor.wordHighlightStrongBackground": "#f5f2eb28",
+    "editor.wordHighlightBackground": "#f2eee81c",
+    "editor.wordHighlightStrongBackground": "#f2eee828",
     "editor.findMatchBackground": "#c7a25270",
     "editor.findMatchHighlightBackground": "#c7a25235",
 
     // --- スクロールバー & スライダー ---
-    "scrollbarSlider.background": "#f5f2eb18",
-    "scrollbarSlider.hoverBackground": "#f5f2eb28",
-    "scrollbarSlider.activeBackground": "#f5f2eb40",
+    "scrollbarSlider.background": "#f2eee818",
+    "scrollbarSlider.hoverBackground": "#f2eee828",
+    "scrollbarSlider.activeBackground": "#f2eee840",
     "scrollbar.shadow": "#00000000",
 
     // --- ガター & 行番号 ---
     "editorIndentGuide.background1": "#22190880",
-    "editorIndentGuide.activeBackground1": "#5a524c90",
-    "editorLineNumber.foreground": "#5a524c",
+    "editorIndentGuide.activeBackground1": "#524e4d90",
+    "editorLineNumber.foreground": "#524e4d",
     "editorLineNumber.activeForeground": "#cfcfcc",
 
     // --- タブ文字色 ---
-    "tab.activeForeground": "#f5f2eb",
+    "tab.activeForeground": "#f2eee8",
     "tab.inactiveForeground": "#8c877d",
 
     // --- UI（メニュー / 入力欄 / ホバー / サジェスト） ---
@@ -103,13 +161,13 @@
     "menu.border": "#39342c80",
 
     "input.background": "#1e1607",
-    "input.foreground": "#f5f2eb",
+    "input.foreground": "#f2eee8",
     "input.placeholderForeground": "#8c877d",
     "input.border": "#39342c",
     "inputOption.activeBackground": "#5b745480",
     "inputOption.activeBorder": "#5b7454",
     "dropdown.background": "#1e1607",
-    "dropdown.foreground": "#f5f2eb",
+    "dropdown.foreground": "#f2eee8",
     "dropdown.border": "#39342c",
 
     "editorHoverWidget.background": "#1e1607",
@@ -145,7 +203,7 @@
     "gitDecoration.renamedResourceForeground": "#8fbcbb",
     "gitDecoration.stageModifiedResourceForeground": "#d6b575",
     "gitDecoration.stageDeletedResourceForeground": "#d38e8e",
-    "gitDecoration.ignoredResourceForeground": "#6b625b",
+    "gitDecoration.ignoredResourceForeground": "#78716c",
     "gitDecoration.conflictingResourceForeground": "#df8a96",
     "gitDecoration.submoduleResourceForeground": "#8fbcbb",
     "editorGutter.modifiedBackground": "#d6b575",
@@ -154,9 +212,9 @@
 
     // --- ターミナル ---
     "terminal.foreground": "#cfcfcc",
-    "terminal.selectionBackground": "#5a524c80",
+    "terminal.selectionBackground": "#524e4d80",
     "terminalCursor.foreground": "#cfcfcc",
-    "terminal.ansiBlack": "#201707",
+    "terminal.ansiBlack": "#1e1607",
     "terminal.ansiRed": "#d38e8e",
     "terminal.ansiGreen": "#9aaf9a",
     "terminal.ansiYellow": "#d6b575",
@@ -164,14 +222,14 @@
     "terminal.ansiMagenta": "#d4aca1",
     "terminal.ansiCyan": "#8fbcbb",
     "terminal.ansiWhite": "#cfcfcc",
-    "terminal.ansiBrightBlack": "#6b625b",
+    "terminal.ansiBrightBlack": "#78716c",
     "terminal.ansiBrightRed": "#df9f9f",
-    "terminal.ansiBrightGreen": "#a2be94",
+    "terminal.ansiBrightGreen": "#b5c7a3",
     "terminal.ansiBrightYellow": "#e2c98f",
     "terminal.ansiBrightBlue": "#8fbcbb",
     "terminal.ansiBrightMagenta": "#dfbec4",
     "terminal.ansiBrightCyan": "#8fbcbb",
-    "terminal.ansiBrightWhite": "#f5f2eb",
+    "terminal.ansiBrightWhite": "#f2eee8",
 
     // --- ターミナル コマンド実行マーク ---
     "terminalCommandDecoration.defaultBackground": "#8c877d80",
@@ -186,7 +244,7 @@
     "button.secondaryHoverBackground": "#39342c",
 
     // --- 分割線 & リサイズドラッグライン (Sash / Borders) ---
-    "sash.hoverBorder": "#b8b2b2",
+    "sash.hoverBorder": "#dad6d0",
     "editorGroup.border": "#39342c",
     "sideBar.border": "#39342c",
     "panel.border": "#39342c",
